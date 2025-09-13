@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">PopGuess</string>
+    <string name="instructions">Trouve le personnage de la Pop Culture</string>
+    <string name="skip">Passer</string>
+    <string name="submit">Valider</string>
+    <string name="score">Score: %d</string>
+    <string name="word_count">%d/10</string>
+    <string name="enter_your_word">Entrez votre mot</string>
+    <string name="congratulations">Bien joué !</string>
+    <string name="you_scored">"Tu as mis : %d points"</string>
+    <string name="exit">Quitter</string>
+    <string name="play_again">ENCORE !!</string>
+    <string name="wrong_guess">Et NON !</string>
+    <string name="hint">Indice</string>
+
+</resources>
